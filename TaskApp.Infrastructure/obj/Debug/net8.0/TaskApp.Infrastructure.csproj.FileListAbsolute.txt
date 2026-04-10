@@ -1,0 +1,17 @@
+C:\Projects\TaskApp\TaskApp.Infrastructure\bin\Debug\net8.0\TaskApp.Infrastructure.deps.json
+C:\Projects\TaskApp\TaskApp.Infrastructure\bin\Debug\net8.0\TaskApp.Infrastructure.runtimeconfig.json
+C:\Projects\TaskApp\TaskApp.Infrastructure\bin\Debug\net8.0\TaskApp.Infrastructure.dll
+C:\Projects\TaskApp\TaskApp.Infrastructure\bin\Debug\net8.0\TaskApp.Infrastructure.pdb
+C:\Projects\TaskApp\TaskApp.Infrastructure\bin\Debug\net8.0\TaskApp.Domain.dll
+C:\Projects\TaskApp\TaskApp.Infrastructure\bin\Debug\net8.0\TaskApp.Domain.pdb
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.csproj.AssemblyReference.cache
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.AssemblyInfoInputs.cache
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.AssemblyInfo.cs
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.csproj.CopyComplete
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.dll
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\refint\TaskApp.Infrastructure.dll
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.pdb
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\TaskApp.Infrastructure.genruntimeconfig.cache
+C:\Projects\TaskApp\TaskApp.Infrastructure\obj\Debug\net8.0\ref\TaskApp.Infrastructure.dll

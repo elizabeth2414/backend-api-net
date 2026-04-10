@@ -1,0 +1,15 @@
+C:\Projects\TaskApp\TaskApp.Application\bin\Debug\net8.0\TaskApp.Application.deps.json
+C:\Projects\TaskApp\TaskApp.Application\bin\Debug\net8.0\TaskApp.Application.dll
+C:\Projects\TaskApp\TaskApp.Application\bin\Debug\net8.0\TaskApp.Application.pdb
+C:\Projects\TaskApp\TaskApp.Application\bin\Debug\net8.0\TaskApp.Domain.dll
+C:\Projects\TaskApp\TaskApp.Application\bin\Debug\net8.0\TaskApp.Domain.pdb
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\TaskApp.Application.csproj.AssemblyReference.cache
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\TaskApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\TaskApp.Application.AssemblyInfoInputs.cache
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\TaskApp.Application.AssemblyInfo.cs
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\TaskApp.Application.csproj.CoreCompileInputs.cache
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\TaskApp.Application.csproj.CopyComplete
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\TaskApp.Application.dll
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\refint\TaskApp.Application.dll
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\TaskApp.Application.pdb
+C:\Projects\TaskApp\TaskApp.Application\obj\Debug\net8.0\ref\TaskApp.Application.dll

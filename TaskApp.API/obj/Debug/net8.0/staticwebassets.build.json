@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "csOLO1cJWuiLFWhGNi4WlhUSgBrrHASzUeYBDFubM8w=",
+  "Source": "TaskApp.API",
+  "BasePath": "_content/TaskApp.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
